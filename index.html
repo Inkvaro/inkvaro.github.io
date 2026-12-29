@@ -18,7 +18,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"WebSite","name":"Inkvaro","url":"https://inkvaro.github.io/"},
-{"@type":"SoftwareApplication","name":"Inkvaro","applicationCategory":"ProductivityApplication","operatingSystem":"Windows 10, Windows 11, Android 8.0 and later","softwareVersion":"1.1.0","description":"A private notebook app that encrypts notes, documents and pictures on your own devices.","url":"https://inkvaro.github.io/","image":"https://inkvaro.github.io/icon.png","screenshot":"https://inkvaro.github.io/home.png","downloadUrl":["https://github.com/inkvaro/inkvaro/releases/download/v1.1.0/Inkvaro-Setup-1.1.0.exe","https://github.com/inkvaro/inkvaro/releases/download/v1.1.0/Inkvaro-1.1.0.apk"]}]}
+{"@type":"SoftwareApplication","name":"Inkvaro","applicationCategory":"ProductivityApplication","operatingSystem":"Windows 10, Windows 11, Android 8.0 and later","softwareVersion":"1.2.0","description":"A private notebook app that encrypts notes, documents and pictures on your own devices.","url":"https://inkvaro.github.io/","image":"https://inkvaro.github.io/icon.png","screenshot":"https://inkvaro.github.io/home.png","downloadUrl":["https://github.com/inkvaro/inkvaro/releases/download/v1.2.0/Inkvaro-Setup-1.2.0.exe","https://github.com/inkvaro/inkvaro/releases/download/v1.2.0/Inkvaro-1.2.0.apk"]}]}
 </script>
 <style>
 @font-face{font-family:Grotesk;src:url(grotesk.woff2) format("woff2");font-weight:400 900;font-display:swap}
@@ -54,6 +54,9 @@ dd{margin:2px 0 0;color:var(--soft)}
 .note{background:var(--note);border-radius:10px;padding:32px 36px}
 .note ul{margin:0;padding-left:20px;max-width:68ch}
 .note li+li{margin-top:8px}
+.note p{margin:16px 0 0;max-width:68ch}
+#update{padding-block:0 40px}
+#update h2{font-size:24px}
 details{border-top:1px solid var(--line);padding:16px 0}
 details:last-of-type{border-bottom:1px solid var(--line)}
 summary{font-weight:650;cursor:pointer}
@@ -74,12 +77,22 @@ footer .wrap{display:flex;gap:22px;flex-wrap:wrap}
     <h1>A notebook only you can open</h1>
     <p class="lead">Inkvaro is a private notebook app for Windows and Android. Write notes and documents, keep pictures and draw on whiteboards. Everything is encrypted on your own device before it is saved.</p>
     <div class="actions">
-      <a class="btn main" id="get" href="https://github.com/inkvaro/inkvaro/releases/download/v1.1.0/Inkvaro-Setup-1.1.0.exe">Download for Windows</a>
-      <a class="btn" id="get-apk" href="https://github.com/inkvaro/inkvaro/releases/download/v1.1.0/Inkvaro-1.1.0.apk">Download for Android</a>
+      <a class="btn main" id="get" href="https://github.com/inkvaro/inkvaro/releases/download/v1.2.0/Inkvaro-Setup-1.2.0.exe">Download for Windows</a>
+      <a class="btn" id="get-apk" href="https://github.com/inkvaro/inkvaro/releases/download/v1.2.0/Inkvaro-1.2.0.apk">Download for Android</a>
       <a class="btn" href="https://discord.gg/XcNNt3aA5u">Join the Discord</a>
     </div>
-    <p class="small" id="get-note" role="status">Version 1.1.0. Windows: 111 MB, for 64-bit Windows 10 and 11. Android: 2.6 MB, for Android 8 and later.</p>
+    <p class="small" id="get-note" role="status">Version 1.2.0. Windows: 111 MB, for 64-bit Windows 10 and 11. Android: 2.6 MB, for Android 8 and later.</p>
   </div>
+  <section class="wrap" id="update"><div class="note"><!-- new --><h2>What's new in 1.2.0</h2>
+    <ul>
+      <li>Copy all your pictures at once: from your phone, a folder on your PC, Google Photos or iCloud Photos. Open Gallery, then Copy all.</li>
+      <li>The gallery stays fast with thousands of pictures, and the Windows app no longer stops at 10 GB.</li>
+      <li>Backups can now be larger than 4 GB.</li>
+      <li>Inkvaro tells you when there is a new version, and what is new in it.</li>
+      <li>The button in that message opens the website, where you can download it.</li>
+      <li>You can turn this off in Settings, under Account.</li>
+    </ul><!-- /new -->
+    <p>Already have Inkvaro? Download the new version above and open it. It replaces the old one and your notes stay, but a backup first is always a good idea.</p></div></section>
   <div class="wrap"><img class="shot" src="home.png" width="1360" height="850" alt="Inkvaro's home screen with a quick note box, two notebooks with patterned covers and a yellow sticky note"></div>
 
   <section class="wrap split">
@@ -87,7 +100,7 @@ footer .wrap{display:flex;gap:22px;flex-wrap:wrap}
       <h2>Write it like a document, keep it like a notebook</h2>
       <dl>
         <dt>A full editor</dt><dd>Tables, columns, equations, drawings and code, with fonts and sizes you choose.</dd>
-        <dt>Pictures that stay put</dt><dd>Drop them on a page or collect them in a gallery with albums.</dd>
+        <dt>All your pictures, encrypted</dt><dd>Copy everything from your phone, a folder on your PC, Google Photos or iCloud Photos. Put them in albums or on a page.</dd>
         <dt>Pages that connect</dt><dd>Link one page to another and see everything that points back.</dd>
         <dt>Your work, in your formats</dt><dd>Import Word, PDF and Markdown. Export to PDF, Word, Markdown or a web page.</dd>
       </dl>
@@ -110,6 +123,7 @@ footer .wrap{display:flex;gap:22px;flex-wrap:wrap}
     <div class="note">
       <h2>What the encryption does, and what it doesn't</h2>
       <ul>
+        <li>The app looks at this website for new versions, which shows the site your internet address but nothing about your notes. You can turn that off.</li>
         <li>Notes, titles, pictures and drawings are locked with AES-256 encryption before they are saved.</li>
         <li>Only your password or your recovery key opens them. If you lose both, nobody can get your notes back.</li>
         <li>Your notes stay on your own devices. If you turn on phone sync, your PC and phone talk directly over your own network, through an encrypted connection.</li>
@@ -135,12 +149,21 @@ footer .wrap{display:flex;gap:22px;flex-wrap:wrap}
     <details><summary>What if I forget my password?</summary><p>Use the recovery key you saved when you created your account. It lets you choose a new password without losing your notes.</p></details>
     <details><summary>Does it work on phones?</summary><p>Yes, on phones with Android 8 or later. Download it with the Android button at the top of this page. There is no iPhone, Mac or Linux version yet.</p></details>
     <details><summary>Do my notes sync when I am not at home?</summary><p>No. Your phone and PC sync when they are on the same Wi-Fi. Until then, each keeps its own copy and saves what you write.</p></details>
+    <details><summary>How do I copy all my pictures into Inkvaro?</summary>
+      <p>Open Gallery, then press Copy all. Your originals are not changed, and pictures you already copied are skipped.</p>
+      <ul>
+        <li><b>On your phone:</b> it finds the pictures stored on the phone, which are the ones Samsung Gallery, Google Photos and other gallery apps show, with their albums. Pictures that are only online are not on the phone, so use a PC for those.</li>
+        <li><b>On your PC:</b> choose a folder, or the ZIP files that Google Photos and iCloud Photos let you download. The app shows the steps.</li>
+      </ul>
+      <p>Videos are not copied. The Windows app can't open HEIC pictures from iPhones, so choose Most Compatible when you download them from iCloud. The Android app can open them.</p></details>
     <details><summary>How do I back up my notes?</summary><p>Open Settings, then Import and backup. You get one encrypted file with every notebook, page and picture.</p></details>
     <details><summary>Where can I get help?</summary><p>Ask in the support channel on <a href="https://discord.gg/XcNNt3aA5u">our Discord</a>.</p></details>
   </section>
 </main>
 <footer><div class="wrap"><span>Inkvaro</span><a href="https://github.com/inkvaro/inkvaro/releases">All downloads</a><a href="https://discord.gg/XcNNt3aA5u">Discord</a></div></footer>
 <script>
+// "Get the update" in the app leads here: keep the download button in view, not only the news below it.
+if (location.hash === '#update') requestAnimationFrame(() => document.querySelector('.actions').scrollIntoView({ block: 'center' }));
 // A link to an answer opens it.
 const openAnswer = () => { const d = location.hash === '#samsung' && document.getElementById('samsung'); if (d) { d.open = true; d.scrollIntoView() } }
 addEventListener('hashchange', openAnswer)
@@ -157,7 +180,7 @@ document.addEventListener('click', (e) => { if (e.target.closest?.('a[href="#sam
   const android = /Android/i.test(ua), apk = document.getElementById('get-apk')
   button.className = android ? 'btn' : 'btn main'
   button.textContent = 'Send link to my computer'
-  if (android) { apk.className = 'btn main'; note.textContent = 'Version 1.1.0, 2.6 MB. For Android 8 and later. Also for Windows 10 and 11. '
+  if (android) { apk.className = 'btn main'; note.textContent = 'Version 1.2.0, 2.6 MB. For Android 8 and later. Also for Windows 10 and 11. '
     const help = document.createElement('a'); help.href = '#samsung'; help.textContent = 'Blocked by your Samsung phone?'; note.append(help) }
   else { apk.remove(); note.textContent = 'There is no iPhone or iPad app yet. Inkvaro runs on Windows and Android, so send the link to one of those.' }
   const copy = async () => {
