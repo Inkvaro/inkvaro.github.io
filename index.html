@@ -103,7 +103,7 @@ footer .wrap{display:flex;gap:22px;flex-wrap:wrap}
       <dt>Connect it to your PC</dt><dd>On your PC, open Settings, then Phone sync, and press Show code. Type the code on your phone and sign in with your PC account.</dd>
       <dt>Away from home</dt><dd>Everything that has synced stays on the phone. New notes are saved there and reach your PC the next time both are on the same Wi-Fi.</dd>
     </dl>
-    <p class="small" style="margin-top:24px">The Android app is new and has only been tested on a simulated phone, so keep backups. Tell us how it runs on yours in <a href="https://discord.gg/XcNNt3aA5u">our Discord</a>.</p>
+    <p class="small" style="margin-top:24px">The Android app is new. It runs on a real Samsung phone, but syncing with a PC has only been tested on a simulated one so far, so keep backups. Tell us how it runs on yours in <a href="https://discord.gg/XcNNt3aA5u">our Discord</a>.</p>
   </section>
 
   <section class="wrap" id="security">
@@ -133,7 +133,7 @@ footer .wrap{display:flex;gap:22px;flex-wrap:wrap}
       </ol>
       <p>Auto Blocker helps protect your phone from harmful apps, so don't install anything else while it is off. You need to do this again when you update Inkvaro. If you would rather leave it on, you can use Inkvaro on Windows.</p></details>
     <details><summary>What if I forget my password?</summary><p>Use the recovery key you saved when you created your account. It lets you choose a new password without losing your notes.</p></details>
-    <details><summary>Does it work on iPhone, Mac or Linux?</summary><p>Not yet. Inkvaro is for Windows and Android.</p></details>
+    <details><summary>Does it work on phones?</summary><p>Yes, on phones with Android 8 or later. Download it with the Android button at the top of this page. There is no iPhone, Mac or Linux version yet.</p></details>
     <details><summary>Do my notes sync when I am not at home?</summary><p>No. Your phone and PC sync when they are on the same Wi-Fi. Until then, each keeps its own copy and saves what you write.</p></details>
     <details><summary>How do I back up my notes?</summary><p>Open Settings, then Import and backup. You get one encrypted file with every notebook, page and picture.</p></details>
     <details><summary>Where can I get help?</summary><p>Ask in the support channel on <a href="https://discord.gg/XcNNt3aA5u">our Discord</a>.</p></details>
@@ -159,7 +159,7 @@ document.addEventListener('click', (e) => { if (e.target.closest?.('a[href="#sam
   button.textContent = 'Send link to my computer'
   if (android) { apk.className = 'btn main'; note.textContent = 'Version 1.1.0, 2.6 MB. For Android 8 and later. Also for Windows 10 and 11. '
     const help = document.createElement('a'); help.href = '#samsung'; help.textContent = 'Blocked by your Samsung phone?'; note.append(help) }
-  else { apk.remove(); note.textContent = 'Inkvaro runs on Windows and Android. Send yourself the link and open it on your PC.' }
+  else { apk.remove(); note.textContent = 'There is no iPhone or iPad app yet. Inkvaro runs on Windows and Android, so send the link to one of those.' }
   const copy = async () => {
     try { await navigator.clipboard.writeText(url); note.textContent = 'Link copied. Paste it in a message or email to yourself.' }
     catch { note.textContent = 'Open inkvaro.github.io on your PC to download it.' }
