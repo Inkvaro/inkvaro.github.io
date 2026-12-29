@@ -145,7 +145,7 @@ footer .wrap{display:flex;gap:22px;flex-wrap:wrap}
 const openAnswer = () => { const d = location.hash === '#samsung' && document.getElementById('samsung'); if (d) { d.open = true; d.scrollIntoView() } }
 addEventListener('hashchange', openAnswer)
 openAnswer()
-document.addEventListener('click', (e) => { if (e.target.closest?.('a[href="#samsung"]')) setTimeout(openAnswer) })
+document.addEventListener('click', (e) => { if (e.target.closest?.('a[href="#samsung"]')) setTimeout(openAnswer) });
 // Phones can't run the Windows installer. Android gets its own app first; both can send this page to a computer.
 (() => {
   const ua = navigator.userAgent
