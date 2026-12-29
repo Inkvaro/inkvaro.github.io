@@ -40,6 +40,7 @@ h1{font-size:clamp(40px,6.4vw,72px);line-height:1.04;letter-spacing:-.03em;margi
 .lead{font-size:20px;color:var(--soft);max-width:54ch;margin:0 0 30px}
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:12px}
 .btn{display:inline-block;padding:13px 22px;border-radius:8px;font-weight:650;text-decoration:none;border:1px solid var(--line);background:var(--paper)}
+button.btn{font:inherit;font-weight:650;cursor:pointer}
 .btn.main{background:var(--blue);border-color:var(--blue);color:#fff}
 .btn:hover{filter:brightness(1.06)}
 .small{font-size:15px;color:var(--soft);margin:0}
@@ -72,10 +73,10 @@ footer .wrap{display:flex;gap:22px;flex-wrap:wrap}
     <h1>A notebook only you can open</h1>
     <p class="lead">Inkvaro is a private notebook app for Windows. Write notes and documents, keep pictures and draw on whiteboards. Everything is encrypted on your own computer before it is saved.</p>
     <div class="actions">
-      <a class="btn main" href="https://github.com/inkvaro/inkvaro/releases/download/v1.0.0/Inkvaro-Setup-1.0.0.exe">Download for Windows</a>
+      <a class="btn main" id="get" href="https://github.com/inkvaro/inkvaro/releases/download/v1.0.0/Inkvaro-Setup-1.0.0.exe">Download for Windows</a>
       <a class="btn" href="https://discord.gg/XcNNt3aA5u">Join the Discord</a>
     </div>
-    <p class="small">Version 1.0.0, 111 MB. For 64-bit Windows 10 and 11.</p>
+    <p class="small" id="get-note" role="status">Version 1.0.0, 111 MB. For 64-bit Windows 10 and 11.</p>
   </div>
   <div class="wrap"><img class="shot" src="home.png" width="1360" height="850" alt="Inkvaro's home screen with a quick note box, two notebooks with patterned covers and a yellow sticky note"></div>
 
@@ -115,5 +116,28 @@ footer .wrap{display:flex;gap:22px;flex-wrap:wrap}
   </section>
 </main>
 <footer><div class="wrap"><span>Inkvaro</span><a href="https://github.com/inkvaro/inkvaro/releases">All downloads</a><a href="https://discord.gg/XcNNt3aA5u">Discord</a></div></footer>
+<script>
+// Phones can't run the Windows installer, so they get a way to send this page to a computer instead.
+(() => {
+  const ua = navigator.userAgent
+  if (!/Android|iPhone|iPad|iPod/i.test(ua) && !(/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) return
+  const link = document.getElementById('get'), note = document.getElementById('get-note')
+  const url = 'https://inkvaro.github.io/'
+  const button = document.createElement('button')
+  button.type = 'button'
+  button.className = 'btn main'
+  button.textContent = 'Send link to my computer'
+  note.textContent = 'Inkvaro runs on Windows 10 and 11. Send yourself the link and open it on your PC.'
+  const copy = async () => {
+    try { await navigator.clipboard.writeText(url); note.textContent = 'Link copied. Paste it in a message or email to yourself.' }
+    catch { note.textContent = 'Open inkvaro.github.io on your PC to download it.' }
+  }
+  button.onclick = async () => {
+    if (!navigator.share) return copy()
+    try { await navigator.share({ title: 'Inkvaro for Windows', url }) } catch (e) { if (e.name !== 'AbortError') await copy() }
+  }
+  link.replaceWith(button)
+})()
+</script>
 </body>
 </html>
