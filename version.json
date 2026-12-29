@@ -1,0 +1,26 @@
+[
+ {
+  "version": "1.2.0",
+  "changes": [
+   "Copy all your pictures at once: from your phone, a folder on your PC, Google Photos or iCloud Photos. Open Gallery, then Copy all.",
+   "The gallery stays fast with thousands of pictures, and the Windows app no longer stops at 10 GB.",
+   "Backups can now be larger than 4 GB.",
+   "Inkvaro tells you when there is a new version, and what is new in it.",
+   "The button in that message opens the website, where you can download it.",
+   "You can turn this off in Settings, under Account."
+  ]
+ },
+ {
+  "version": "1.1.0",
+  "changes": [
+   "Inkvaro is now also an Android app.",
+   "Your phone and PC can sync notes and photos over your own Wi-Fi."
+  ]
+ },
+ {
+  "version": "1.0.0",
+  "changes": [
+   "The first public version, for Windows."
+  ]
+ }
+]
