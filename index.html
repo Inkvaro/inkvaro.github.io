@@ -3,22 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Inkvaro: private, encrypted notebook app for Windows</title>
-<meta name="description" content="Inkvaro is a private notebook app for Windows. Write notes and documents, keep pictures and draw on whiteboards. Everything is encrypted on your own computer.">
+<title>Inkvaro: private, encrypted notebook app for Windows and Android</title>
+<meta name="description" content="Inkvaro is a private notebook app for Windows and Android. Write notes and documents, keep pictures and draw on whiteboards. Everything is encrypted on your own devices.">
 <link rel="canonical" href="https://inkvaro.github.io/">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#3348d6">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Inkvaro">
 <meta property="og:title" content="Inkvaro: private, encrypted notebook app">
-<meta property="og:description" content="Notes, documents and pictures, encrypted on your own computer. For Windows.">
+<meta property="og:description" content="Notes, documents and pictures, encrypted on your own devices. For Windows and Android.">
 <meta property="og:url" content="https://inkvaro.github.io/">
 <meta property="og:image" content="https://inkvaro.github.io/home.png">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"WebSite","name":"Inkvaro","url":"https://inkvaro.github.io/"},
-{"@type":"SoftwareApplication","name":"Inkvaro","applicationCategory":"ProductivityApplication","operatingSystem":"Windows 10, Windows 11","softwareVersion":"1.0.0","description":"A private notebook app that encrypts notes, documents and pictures on your own computer.","url":"https://inkvaro.github.io/","image":"https://inkvaro.github.io/icon.png","screenshot":"https://inkvaro.github.io/home.png","downloadUrl":"https://github.com/inkvaro/inkvaro/releases/download/v1.0.0/Inkvaro-Setup-1.0.0.exe"}]}
+{"@type":"SoftwareApplication","name":"Inkvaro","applicationCategory":"ProductivityApplication","operatingSystem":"Windows 10, Windows 11, Android 8.0 and later","softwareVersion":"1.1.0","description":"A private notebook app that encrypts notes, documents and pictures on your own devices.","url":"https://inkvaro.github.io/","image":"https://inkvaro.github.io/icon.png","screenshot":"https://inkvaro.github.io/home.png","downloadUrl":["https://github.com/inkvaro/inkvaro/releases/download/v1.1.0/Inkvaro-Setup-1.1.0.exe","https://github.com/inkvaro/inkvaro/releases/download/v1.1.0/Inkvaro-1.1.0.apk"]}]}
 </script>
 <style>
 @font-face{font-family:Grotesk;src:url(grotesk.woff2) format("woff2");font-weight:400 900;font-display:swap}
@@ -66,17 +66,18 @@ footer .wrap{display:flex;gap:22px;flex-wrap:wrap}
 <body>
 <header><div class="wrap">
   <a class="brand" href="/"><img src="icon.svg" alt="">Inkvaro</a>
-  <nav aria-label="Main"><a href="#security">Encryption</a><a href="#questions">Questions</a><a href="https://discord.gg/XcNNt3aA5u">Discord</a></nav>
+  <nav aria-label="Main"><a href="#phone">Phone</a><a href="#security">Encryption</a><a href="#questions">Questions</a><a href="https://discord.gg/XcNNt3aA5u">Discord</a></nav>
 </div></header>
 <main>
   <div class="wrap hero">
     <h1>A notebook only you can open</h1>
-    <p class="lead">Inkvaro is a private notebook app for Windows. Write notes and documents, keep pictures and draw on whiteboards. Everything is encrypted on your own computer before it is saved.</p>
+    <p class="lead">Inkvaro is a private notebook app for Windows and Android. Write notes and documents, keep pictures and draw on whiteboards. Everything is encrypted on your own device before it is saved.</p>
     <div class="actions">
-      <a class="btn main" id="get" href="https://github.com/inkvaro/inkvaro/releases/download/v1.0.0/Inkvaro-Setup-1.0.0.exe">Download for Windows</a>
+      <a class="btn main" id="get" href="https://github.com/inkvaro/inkvaro/releases/download/v1.1.0/Inkvaro-Setup-1.1.0.exe">Download for Windows</a>
+      <a class="btn" id="get-apk" href="https://github.com/inkvaro/inkvaro/releases/download/v1.1.0/Inkvaro-1.1.0.apk">Download for Android</a>
       <a class="btn" href="https://discord.gg/XcNNt3aA5u">Join the Discord</a>
     </div>
-    <p class="small" id="get-note" role="status">Version 1.0.0, 111 MB. For 64-bit Windows 10 and 11.</p>
+    <p class="small" id="get-note" role="status">Version 1.1.0. Windows: 111 MB, for 64-bit Windows 10 and 11. Android: 2.6 MB, for Android 8 and later.</p>
   </div>
   <div class="wrap"><img class="shot" src="home.png" width="1360" height="850" alt="Inkvaro's home screen with a quick note box, two notebooks with patterned covers and a yellow sticky note"></div>
 
@@ -93,14 +94,26 @@ footer .wrap{display:flex;gap:22px;flex-wrap:wrap}
     <img class="shot" src="page.png" width="1360" height="850" loading="lazy" alt="An open page in Inkvaro's editor with headings, lists and a highlighted note">
   </section>
 
+  <section class="wrap" id="phone">
+    <h2>Take it with you on Android</h2>
+    <p class="lead">Use the same account on your phone and PC. Notes and photos sync over your own Wi-Fi when Inkvaro is open on both, and they never go through the internet.</p>
+    <dl>
+      <dt>Install it</dt><dd>Open this page on your phone and download the Android app. Android asks you to allow the install, because Inkvaro is not in the Play Store.</dd>
+      <dt>Connect it to your PC</dt><dd>On your PC, open Settings, then Phone sync, and press Show code. Type the code on your phone and sign in with your PC account.</dd>
+      <dt>Away from home</dt><dd>Everything that has synced stays on the phone. New notes are saved there and reach your PC the next time both are on the same Wi-Fi.</dd>
+    </dl>
+    <p class="small" style="margin-top:24px">The Android app is new and has only been tested on a simulated phone, so keep backups. Tell us how it runs on yours in <a href="https://discord.gg/XcNNt3aA5u">our Discord</a>.</p>
+  </section>
+
   <section class="wrap" id="security">
     <div class="note">
       <h2>What the encryption does, and what it doesn't</h2>
       <ul>
         <li>Notes, titles, pictures and drawings are locked with AES-256 encryption before they are saved.</li>
         <li>Only your password or your recovery key opens them. If you lose both, nobody can get your notes back.</li>
-        <li>Your notes stay on your computer. The desktop app does not sync them to other computers.</li>
-        <li>It can't protect you from malware, or from someone using your computer while Inkvaro is unlocked.</li>
+        <li>Your notes stay on your own devices. If you turn on phone sync, your PC and phone talk directly over your own network, through an encrypted connection.</li>
+        <li>It can't protect you from malware, or from someone using your computer or phone while Inkvaro is unlocked.</li>
+        <li>A short PIN on the Windows app is easier to guess than your password for someone who copies the app's files. Use your password if that worries you.</li>
         <li>Inkvaro is an early version and its encryption has not been independently reviewed. Keep backups of anything important.</li>
       </ul>
     </div>
@@ -110,14 +123,15 @@ footer .wrap{display:flex;gap:22px;flex-wrap:wrap}
     <h2>Questions</h2>
     <details><summary>Why does Windows warn me when I install it?</summary><p>Inkvaro is not signed with a paid certificate yet, so Windows doesn't recognise the publisher. Only install it from this page. The download page lists a checksum you can use to confirm the file is genuine.</p></details>
     <details><summary>What if I forget my password?</summary><p>Use the recovery key you saved when you created your account. It lets you choose a new password without losing your notes.</p></details>
-    <details><summary>Does it work on Mac, Linux or phones?</summary><p>Not yet. Inkvaro is for Windows.</p></details>
+    <details><summary>Does it work on iPhone, Mac or Linux?</summary><p>Not yet. Inkvaro is for Windows and Android.</p></details>
+    <details><summary>Do my notes sync when I am not at home?</summary><p>No. Your phone and PC sync when they are on the same Wi-Fi. Until then, each keeps its own copy and saves what you write.</p></details>
     <details><summary>How do I back up my notes?</summary><p>Open Settings, then Import and backup. You get one encrypted file with every notebook, page and picture.</p></details>
     <details><summary>Where can I get help?</summary><p>Ask in the support channel on <a href="https://discord.gg/XcNNt3aA5u">our Discord</a>.</p></details>
   </section>
 </main>
 <footer><div class="wrap"><span>Inkvaro</span><a href="https://github.com/inkvaro/inkvaro/releases">All downloads</a><a href="https://discord.gg/XcNNt3aA5u">Discord</a></div></footer>
 <script>
-// Phones can't run the Windows installer, so they get a way to send this page to a computer instead.
+// Phones can't run the Windows installer. Android gets its own app first; both can send this page to a computer.
 (() => {
   const ua = navigator.userAgent
   if (!/Android|iPhone|iPad|iPod/i.test(ua) && !(/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) return
@@ -125,18 +139,21 @@ footer .wrap{display:flex;gap:22px;flex-wrap:wrap}
   const url = 'https://inkvaro.github.io/'
   const button = document.createElement('button')
   button.type = 'button'
-  button.className = 'btn main'
+  const android = /Android/i.test(ua), apk = document.getElementById('get-apk')
+  button.className = android ? 'btn' : 'btn main'
   button.textContent = 'Send link to my computer'
-  note.textContent = 'Inkvaro runs on Windows 10 and 11. Send yourself the link and open it on your PC.'
+  if (android) { apk.className = 'btn main'; note.textContent = 'Version 1.1.0, 2.6 MB. For Android 8 and later. Also for Windows 10 and 11.' }
+  else { apk.remove(); note.textContent = 'Inkvaro runs on Windows and Android. Send yourself the link and open it on your PC.' }
   const copy = async () => {
     try { await navigator.clipboard.writeText(url); note.textContent = 'Link copied. Paste it in a message or email to yourself.' }
     catch { note.textContent = 'Open inkvaro.github.io on your PC to download it.' }
   }
   button.onclick = async () => {
     if (!navigator.share) return copy()
-    try { await navigator.share({ title: 'Inkvaro for Windows', url }) } catch (e) { if (e.name !== 'AbortError') await copy() }
+    try { await navigator.share({ title: 'Inkvaro', url }) } catch (e) { if (e.name !== 'AbortError') await copy() }
   }
-  link.replaceWith(button)
+  link.remove()
+  document.querySelector('.actions').insertBefore(button, android ? apk.nextSibling : document.querySelector('.actions').firstChild)
 })()
 </script>
 </body>
