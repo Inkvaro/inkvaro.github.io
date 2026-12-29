@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inkvaro: private, encrypted notebook app for Windows</title>
+<meta name="description" content="Inkvaro is a private notebook app for Windows. Write notes and documents, keep pictures and draw on whiteboards. Everything is encrypted on your own computer.">
+<link rel="canonical" href="https://inkvaro.github.io/">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#3348d6">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Inkvaro">
+<meta property="og:title" content="Inkvaro: private, encrypted notebook app">
+<meta property="og:description" content="Notes, documents and pictures, encrypted on your own computer. For Windows.">
+<meta property="og:url" content="https://inkvaro.github.io/">
+<meta property="og:image" content="https://inkvaro.github.io/home.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebSite","name":"Inkvaro","url":"https://inkvaro.github.io/"},
+{"@type":"SoftwareApplication","name":"Inkvaro","applicationCategory":"ProductivityApplication","operatingSystem":"Windows 10, Windows 11","softwareVersion":"1.0.0","description":"A private notebook app that encrypts notes, documents and pictures on your own computer.","url":"https://inkvaro.github.io/","image":"https://inkvaro.github.io/icon.png","screenshot":"https://inkvaro.github.io/home.png","downloadUrl":"https://github.com/inkvaro/inkvaro/releases/download/v1.0.0/Inkvaro-Setup-1.0.0.exe"}]}
+</script>
+<style>
+@font-face{font-family:Grotesk;src:url(grotesk.woff2) format("woff2");font-weight:400 900;font-display:swap}
+:root{--bg:#eff1ef;--paper:#fff;--ink:#151a18;--soft:#56605b;--line:#d5dad6;--blue:#3348d6;--note:#ffe794;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#121514;--paper:#1a1f1d;--ink:#e9edea;--soft:#a3ada8;--line:#2d3431;--note:#2c2a19;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Grotesk,"Segoe UI",sans-serif}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding-inline:24px}
+header .wrap{display:flex;align-items:center;gap:24px;padding-block:20px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:750;font-size:20px;text-decoration:none;margin-right:auto}
+.brand img{width:30px;height:30px}
+nav{display:flex;gap:22px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--soft)}
+nav a:hover{color:var(--ink);text-decoration:underline}
+.hero{padding-block:64px 56px}
+h1{font-size:clamp(40px,6.4vw,72px);line-height:1.04;letter-spacing:-.03em;margin:0 0 20px;max-width:14ch;text-wrap:balance}
+.lead{font-size:20px;color:var(--soft);max-width:54ch;margin:0 0 30px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:12px}
+.btn{display:inline-block;padding:13px 22px;border-radius:8px;font-weight:650;text-decoration:none;border:1px solid var(--line);background:var(--paper)}
+.btn.main{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn:hover{filter:brightness(1.06)}
+.small{font-size:15px;color:var(--soft);margin:0}
+.shot{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px}
+section{padding-block:64px}
+h2{font-size:clamp(28px,3.6vw,38px);line-height:1.15;letter-spacing:-.02em;margin:0 0 16px;text-wrap:balance}
+.split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:center}
+dl{margin:0}
+dt{font-weight:700;margin-top:18px}
+dd{margin:2px 0 0;color:var(--soft)}
+.note{background:var(--note);border-radius:10px;padding:32px 36px}
+.note ul{margin:0;padding-left:20px;max-width:68ch}
+.note li+li{margin-top:8px}
+details{border-top:1px solid var(--line);padding:16px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{font-weight:650;cursor:pointer}
+details p{margin:10px 0 0;color:var(--soft);max-width:68ch}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--soft);font-size:15px}
+footer .wrap{display:flex;gap:22px;flex-wrap:wrap}
+@media (max-width:820px){.split{grid-template-columns:1fr;gap:28px}.hero{padding-block:36px 32px}section{padding-block:40px}.note{padding:26px 22px}header .wrap{flex-wrap:wrap;gap:12px 24px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="/"><img src="icon.svg" alt="">Inkvaro</a>
+  <nav aria-label="Main"><a href="#security">Encryption</a><a href="#questions">Questions</a><a href="https://discord.gg/XcNNt3aA5u">Discord</a></nav>
+</div></header>
+<main>
+  <div class="wrap hero">
+    <h1>A notebook only you can open</h1>
+    <p class="lead">Inkvaro is a private notebook app for Windows. Write notes and documents, keep pictures and draw on whiteboards. Everything is encrypted on your own computer before it is saved.</p>
+    <div class="actions">
+      <a class="btn main" href="https://github.com/inkvaro/inkvaro/releases/download/v1.0.0/Inkvaro-Setup-1.0.0.exe">Download for Windows</a>
+      <a class="btn" href="https://discord.gg/XcNNt3aA5u">Join the Discord</a>
+    </div>
+    <p class="small">Version 1.0.0, 111 MB. For 64-bit Windows 10 and 11.</p>
+  </div>
+  <div class="wrap"><img class="shot" src="home.png" width="1360" height="850" alt="Inkvaro's home screen with a quick note box, two notebooks with patterned covers and a yellow sticky note"></div>
+
+  <section class="wrap split">
+    <div>
+      <h2>Write it like a document, keep it like a notebook</h2>
+      <dl>
+        <dt>A full editor</dt><dd>Tables, columns, equations, drawings and code, with fonts and sizes you choose.</dd>
+        <dt>Pictures that stay put</dt><dd>Drop them on a page or collect them in a gallery with albums.</dd>
+        <dt>Pages that connect</dt><dd>Link one page to another and see everything that points back.</dd>
+        <dt>Your work, in your formats</dt><dd>Import Word, PDF and Markdown. Export to PDF, Word, Markdown or a web page.</dd>
+      </dl>
+    </div>
+    <img class="shot" src="page.png" width="1360" height="850" loading="lazy" alt="An open page in Inkvaro's editor with headings, lists and a highlighted note">
+  </section>
+
+  <section class="wrap" id="security">
+    <div class="note">
+      <h2>What the encryption does, and what it doesn't</h2>
+      <ul>
+        <li>Notes, titles, pictures and drawings are locked with AES-256 encryption before they are saved.</li>
+        <li>Only your password or your recovery key opens them. If you lose both, nobody can get your notes back.</li>
+        <li>Your notes stay on your computer. The desktop app does not sync them to other computers.</li>
+        <li>It can't protect you from malware, or from someone using your computer while Inkvaro is unlocked.</li>
+        <li>Inkvaro is an early version and its encryption has not been independently reviewed. Keep backups of anything important.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="wrap" id="questions">
+    <h2>Questions</h2>
+    <details><summary>Why does Windows warn me when I install it?</summary><p>Inkvaro is not signed with a paid certificate yet, so Windows doesn't recognise the publisher. Only install it from this page. The download page lists a checksum you can use to confirm the file is genuine.</p></details>
+    <details><summary>What if I forget my password?</summary><p>Use the recovery key you saved when you created your account. It lets you choose a new password without losing your notes.</p></details>
+    <details><summary>Does it work on Mac, Linux or phones?</summary><p>Not yet. Inkvaro is for Windows.</p></details>
+    <details><summary>How do I back up my notes?</summary><p>Open Settings, then Import and backup. You get one encrypted file with every notebook, page and picture.</p></details>
+    <details><summary>Where can I get help?</summary><p>Ask in the support channel on <a href="https://discord.gg/XcNNt3aA5u">our Discord</a>.</p></details>
+  </section>
+</main>
+<footer><div class="wrap"><span>Inkvaro</span><a href="https://github.com/inkvaro/inkvaro/releases">All downloads</a><a href="https://discord.gg/XcNNt3aA5u">Discord</a></div></footer>
+</body>
+</html>
