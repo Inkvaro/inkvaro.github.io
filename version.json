@@ -1,5 +1,11 @@
 [
  {
+  "version": "1.4.0",
+  "changes": [
+   "The Windows app can keep your pictures on another drive. Open Settings, then Import and backup, then Choose another place. Every copy is checked before the old ones are removed."
+  ]
+ },
+ {
   "version": "1.3.0",
   "changes": [
    "Copying pictures no longer stops when your PC runs out of space. They stay on your phone, go over once there is room, and Inkvaro tells you.",
