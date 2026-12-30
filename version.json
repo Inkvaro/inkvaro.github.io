@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.3.0",
+  "changes": [
+   "Copying pictures no longer stops when your PC runs out of space. They stay on your phone, go over once there is room, and Inkvaro tells you.",
+   "Pictures that could not be read are tried again, and pictures that are already here are skipped, even when your phone hands over a slightly different file.",
+   "More fields save as you type, including the quick note on Home. If your device is full, Inkvaro tells you and keeps trying to save.",
+   "Adding pictures to a note is quicker: use the Picture button at the start of the toolbar, or Add pictures in a notebook.",
+   "A new Refresh button at the top gets the latest notes and pictures without closing the app."
+  ]
+ },
+ {
   "version": "1.2.1",
   "changes": [
    "The Android app now asks if you want to copy the pictures on your phone. You can also do it later: open Gallery, then Copy all.",
