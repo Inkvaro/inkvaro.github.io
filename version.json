@@ -1,5 +1,13 @@
 [
  {
+  "version": "1.2.1",
+  "changes": [
+   "The Android app now asks if you want to copy the pictures on your phone. You can also do it later: open Gallery, then Copy all.",
+   "Notes now sync before pictures, so a big picture library no longer holds them up.",
+   "The Android app remembers your choices even if you close it right away, and keeps pictures safer if the battery dies."
+  ]
+ },
+ {
   "version": "1.2.0",
   "changes": [
    "Copy all your pictures at once: from your phone, a folder on your PC, Google Photos or iCloud Photos. Open Gallery, then Copy all.",
