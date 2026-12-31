@@ -18,7 +18,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"WebSite","name":"Inkvaro","url":"https://inkvaro.github.io/"},
-{"@type":"SoftwareApplication","name":"Inkvaro","applicationCategory":"ProductivityApplication","operatingSystem":"Windows 10, Windows 11, Android 8.0 and later","softwareVersion":"1.4.0","description":"A private notebook app that encrypts notes, documents and pictures on your own devices.","url":"https://inkvaro.github.io/","image":"https://inkvaro.github.io/icon.png","screenshot":"https://inkvaro.github.io/home.png","downloadUrl":["https://github.com/inkvaro/inkvaro/releases/download/v1.4.0/Inkvaro-Setup-1.4.0.exe","https://github.com/inkvaro/inkvaro/releases/download/v1.4.0/Inkvaro-1.4.0.apk"]}]}
+{"@type":"SoftwareApplication","name":"Inkvaro","applicationCategory":"ProductivityApplication","operatingSystem":"Windows 10, Windows 11, Android 8.0 and later","softwareVersion":"1.5.0","description":"A private notebook app that encrypts notes, documents and pictures on your own devices.","url":"https://inkvaro.github.io/","image":"https://inkvaro.github.io/icon.png","screenshot":"https://inkvaro.github.io/home.png","downloadUrl":["https://github.com/inkvaro/inkvaro/releases/download/v1.5.0/Inkvaro-Setup-1.5.0.exe","https://github.com/inkvaro/inkvaro/releases/download/v1.5.0/Inkvaro-1.5.0.apk"]}]}
 </script>
 <style>
 @font-face{font-family:Grotesk;src:url(grotesk.woff2) format("woff2");font-weight:400 900;font-display:swap}
@@ -77,15 +77,18 @@ footer .wrap{display:flex;gap:22px;flex-wrap:wrap}
     <h1>A notebook only you can open</h1>
     <p class="lead">Inkvaro is a private notebook app for Windows and Android. Write notes and documents, keep pictures and draw on whiteboards. Everything is encrypted on your own device before it is saved.</p>
     <div class="actions">
-      <a class="btn main" id="get" href="https://github.com/inkvaro/inkvaro/releases/download/v1.4.0/Inkvaro-Setup-1.4.0.exe">Download for Windows</a>
-      <a class="btn" id="get-apk" href="https://github.com/inkvaro/inkvaro/releases/download/v1.4.0/Inkvaro-1.4.0.apk">Download for Android</a>
+      <a class="btn main" id="get" href="https://github.com/inkvaro/inkvaro/releases/download/v1.5.0/Inkvaro-Setup-1.5.0.exe">Download for Windows</a>
+      <a class="btn" id="get-apk" href="https://github.com/inkvaro/inkvaro/releases/download/v1.5.0/Inkvaro-1.5.0.apk">Download for Android</a>
       <a class="btn" href="https://discord.gg/XcNNt3aA5u">Join the Discord</a>
     </div>
-    <p class="small" id="get-note" role="status">Version 1.4.0. Windows: 111 MB, for 64-bit Windows 10 and 11. Android: 2.6 MB, for Android 8 and later.</p>
+    <p class="small" id="get-note" role="status">Version 1.5.0. Windows: 111 MB, for 64-bit Windows 10 and 11. Android: 2.6 MB, for Android 8 and later.</p>
   </div>
-  <section class="wrap" id="update"><div class="note"><!-- new --><h2>What's new in 1.4.0</h2>
+  <section class="wrap" id="update"><div class="note"><!-- new --><h2>What's new in 1.5.0</h2>
     <ul>
-      <li>The Windows app can keep your pictures on another drive. Open Settings, then Import and backup, then Choose another place. Every copy is checked before the old ones are removed.</li>
+      <li>Add pictures that are already in Inkvaro to an album: open the album and press Add pictures.</li>
+      <li>Add pictures from your gallery to a notebook, on a new page or one you already have. Select them in the gallery and press Notebook, or press Add pictures in the notebook.</li>
+      <li>When a picture is open, one button adds it to an album or a notebook.</li>
+      <li>Each notebook remembers the font you chose, and new pages in it start with that font.</li>
     </ul><!-- /new -->
     <p>Already have Inkvaro? Download the new version above and open it. It replaces the old one and your notes stay, but a backup first is always a good idea.</p></div></section>
   <div class="wrap"><img class="shot" src="home.png" width="1360" height="850" alt="Inkvaro's home screen with a quick note box, two notebooks with patterned covers and a yellow sticky note"></div>
@@ -175,7 +178,7 @@ document.addEventListener('click', (e) => { if (e.target.closest?.('a[href="#sam
   const android = /Android/i.test(ua), apk = document.getElementById('get-apk')
   button.className = android ? 'btn' : 'btn main'
   button.textContent = 'Send link to my computer'
-  if (android) { apk.className = 'btn main'; note.textContent = 'Version 1.4.0, 2.6 MB. For Android 8 and later. Also for Windows 10 and 11. '
+  if (android) { apk.className = 'btn main'; note.textContent = 'Version 1.5.0, 2.6 MB. For Android 8 and later. Also for Windows 10 and 11. '
     const help = document.createElement('a'); help.href = '#samsung'; help.textContent = 'Blocked by your Samsung phone?'; note.append(help) }
   else { apk.remove(); note.textContent = 'There is no iPhone or iPad app yet. Inkvaro runs on Windows and Android, so send the link to one of those.' }
   const copy = async () => {
