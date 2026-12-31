@@ -1,5 +1,14 @@
 [
  {
+  "version": "1.5.0",
+  "changes": [
+   "Add pictures that are already in Inkvaro to an album: open the album and press Add pictures.",
+   "Add pictures from your gallery to a notebook, on a new page or one you already have. Select them in the gallery and press Notebook, or press Add pictures in the notebook.",
+   "When a picture is open, one button adds it to an album or a notebook.",
+   "Each notebook remembers the font you chose, and new pages in it start with that font."
+  ]
+ },
+ {
   "version": "1.4.0",
   "changes": [
    "The Windows app can keep your pictures on another drive. Open Settings, then Import and backup, then Choose another place. Every copy is checked before the old ones are removed."
